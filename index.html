@@ -3,67 +3,123 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="FreeUse brings together automatically refreshed updates on technology, science, business and knowledge, with links to original sources.">
-  <meta name="theme-color" content="#101827">
-  <title>FreeUse — Discover what's useful</title>
+  <meta name="description" content="FreeUse explores technology, AI, science, business and useful ideas through curated updates and links to original publishers.">
+  <meta name="theme-color" content="#080f1d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FreeUse — Ideas for a changing world">
+  <meta property="og:description" content="Explore technology, AI, science, business and useful knowledge.">
+  <meta property="og:site_name" content="FreeUse">
+  <title>FreeUse — Ideas for a changing world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <script defer src="assets/app.js"></script>
-  <!-- AdSense: after approval, paste the official site-wide script supplied by AdSense here. -->
+  <!-- Add the official AdSense code here only after approval. -->
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./"><span class="brand-mark">F</span> FreeUse<span class="dot">.</span></a>
-    <nav><a href="#latest">Latest</a><a href="#about">About</a></nav>
+  <div class="announcement"><span class="pulse"></span> CURIOUS MINDS, START HERE <span class="announcement-note">Ideas, discoveries and useful updates.</span></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="FreeUse home"><span class="brand-symbol">F<span>.</span></span><span class="brand-word">freeuse</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a class="nav-link active" href="./">Home</a>
+        <a class="nav-link" href="#latest" data-nav-category="Technology">Technology</a>
+        <a class="nav-link" href="#latest" data-nav-category="AI">AI</a>
+        <a class="nav-link" href="#latest" data-nav-category="Science">Science</a>
+        <a class="nav-link" href="#latest" data-nav-category="Business">Business</a>
+        <a class="nav-link" href="#latest" data-nav-category="Knowledge">Knowledge</a>
+      </nav>
+      <a class="header-cta" href="#latest">Explore stories <span>↗</span></a>
+    </div>
   </header>
 
   <main>
-    <section class="hero">
-      <div class="eyebrow"><span class="live-dot"></span> AUTOMATICALLY REFRESHED</div>
-      <h1>Discover what's<br><em>useful.</em></h1>
-      <p>Fresh links and updates across technology, science, business and knowledge — collected in one simple place.</p>
-      <a class="hero-link" href="#latest">Explore latest updates <span>↘</span></a>
-    </section>
-
-    <section class="ad-slot" aria-label="Advertisement">
-      <span>ADVERTISEMENT</span>
-      <div>Ad space — available after AdSense approval</div>
-    </section>
-
-    <section id="latest" class="feed-section">
-      <div class="section-heading">
-        <div><div class="eyebrow">THE DAILY DISCOVERY</div><h2>Latest updates</h2></div>
-        <span id="updated" class="updated">Loading updates…</span>
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="kicker"><span class="kicker-line"></span> THE WORLD, MADE MORE INTERESTING</div>
+        <h1>Ideas for a<br><em>changing world.</em></h1>
+        <p class="hero-description">A thoughtful stream of discoveries, technology shifts and useful knowledge — curated to help you stay curious.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#latest">Explore the latest <span>↘</span></a>
+          <a class="text-link" href="#about">What is FreeUse? <span>→</span></a>
+        </div>
+        <div class="hero-proof"><span class="proof-icon">✳</span><span>Curated topics</span><i></i><span>Original-source links</span><i></i><span>Refreshed automatically</span></div>
       </div>
-      <div class="filters" role="group" aria-label="Filter updates">
-        <button class="filter active" data-category="All">All</button>
-        <button class="filter" data-category="Technology">Technology</button>
-        <button class="filter" data-category="Science">Science</button>
-        <button class="filter" data-category="Business">Business</button>
-        <button class="filter" data-category="Knowledge">Knowledge</button>
+      <div class="hero-art" aria-label="Abstract digital editorial illustration">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-glow"></div>
+        <div class="art-core"><span class="core-spark">✳</span><strong>STAY<br>CURIOUS</strong><small>EXPLORE / LEARN / GROW</small></div>
+        <div class="art-tag tag-top"><span class="tag-dot"></span> SIGNALS OF TOMORROW</div>
+        <div class="art-tag tag-bottom">VOL. 01 <span>—</span> ALWAYS EVOLVING</div>
+        <span class="art-cross cross-one">+</span><span class="art-cross cross-two">+</span>
       </div>
-      <div id="feed" class="feed-grid">
-        <div class="loading-card">Loading the latest updates…</div>
-      </div>
-      <p id="empty" class="empty" hidden>No updates in this category right now. Please check again later.</p>
-      <p class="source-note">Updates are summaries and headlines from external publishers. Select “Read source” to visit the original publisher.</p>
     </section>
 
-    <section class="ad-slot lower" aria-label="Advertisement">
-      <span>ADVERTISEMENT</span>
-      <div>Ad space — available after AdSense approval</div>
+    <section class="topic-strip wrap" aria-label="Explore topics">
+      <span class="strip-label">EXPLORE BY INTEREST</span>
+      <button class="topic-chip active" data-category="All">All stories <span>↗</span></button>
+      <button class="topic-chip" data-category="Technology">Technology</button>
+      <button class="topic-chip" data-category="AI">Artificial intelligence</button>
+      <button class="topic-chip" data-category="Science">Science</button>
+      <button class="topic-chip" data-category="Business">Business</button>
+      <button class="topic-chip" data-category="Knowledge">Knowledge</button>
     </section>
 
-    <section id="about" class="about">
-      <div class="eyebrow">ABOUT FREEUSE</div>
-      <h2>Useful information.<br>One simple destination.</h2>
-      <p>FreeUse automatically checks selected public RSS feeds and displays brief, attributed previews with links to their original sources. We do not claim ownership of third-party reporting.</p>
+    <section class="content-section wrap" id="latest">
+      <div class="section-head">
+        <div><div class="kicker"><span class="kicker-line"></span> FRESH PERSPECTIVES</div><h2>Explore the latest<span class="blue-period">.</span></h2><p class="section-intro">A changing collection of stories worth your attention.</p></div>
+        <div class="feed-status"><span class="status-dot"></span><span id="updated">Preparing the latest feed…</span></div>
+      </div>
+      <div class="tools-row">
+        <div class="filter-list" role="group" aria-label="Filter stories">
+          <button class="filter active" data-category="All">All</button>
+          <button class="filter" data-category="Technology">Technology</button>
+          <button class="filter" data-category="AI">AI</button>
+          <button class="filter" data-category="Science">Science</button>
+          <button class="filter" data-category="Business">Business</button>
+          <button class="filter" data-category="Knowledge">Knowledge</button>
+        </div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search stories..." autocomplete="off"><kbd>/</kbd></label>
+      </div>
+      <div class="feature-grid" id="featureGrid">
+        <div class="feature-skeleton"></div><div class="feature-skeleton"></div><div class="feature-skeleton"></div>
+      </div>
+      <div class="results-line"><span id="resultsCount">Loading stories</span><span class="results-rule"></span><span>UPDATED AUTOMATICALLY</span></div>
+      <div id="feed" class="feed-grid" aria-live="polite"><div class="loading-card">Gathering useful updates…</div></div>
+      <p id="empty" class="empty" hidden>No stories match this search. Try another keyword or category.</p>
+      <div class="feed-error" id="feedError" hidden>We couldn't load the latest feed right now. Please try again later.</div>
+      <p class="source-note">FreeUse displays short previews and links to original publishers. Read each publisher's source for the complete report.</p>
+    </section>
+
+    <section class="editorial-band">
+      <div class="wrap editorial-inner">
+        <div><div class="kicker"><span class="kicker-line"></span> A LITTLE MORE CURIOSITY</div><h2>Good questions<br>lead to <em>better ideas.</em></h2></div>
+        <p>From emerging technology to scientific breakthroughs, explore topics that can expand the way you see the world.</p>
+        <a class="round-link" href="#latest" aria-label="Explore stories">↗</a>
+      </div>
+    </section>
+
+    <section class="about-section wrap" id="about">
+      <div class="about-label"><span class="kicker-line"></span> THE FREEUSE POINT OF VIEW</div>
+      <div class="about-content"><h2>Useful information.<br><em>Less noise.</em></h2><p>FreeUse is an independent discovery platform that brings selected public-feed headlines and brief previews into one place. We aim to make exploration easier while directing readers to the original publishers for full coverage.</p><a class="text-link" href="disclaimer.html">How our updates work <span>→</span></a></div>
+      <div class="about-stats"><div><strong>05</strong><span>TOPIC AREAS</span></div><div><strong>01</strong><span>CURIOUS COMMUNITY</span></div><div><strong>∞</strong><span>THINGS TO DISCOVER</span></div></div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="wrap newsletter-inner"><div><div class="kicker"><span class="kicker-line"></span> KEEP EXPLORING</div><h2>Stay curious.<br><em>Stay informed.</em></h2></div><div class="newsletter-copy"><p>New ideas are always around the corner. Visit FreeUse whenever you want a fresh perspective.</p><a class="button button-light" href="#latest">Browse latest stories <span>↗</span></a><small>No newsletter signup is active on this static website.</small></div></div>
     </section>
   </main>
 
-  <footer>
-    <a class="brand" href="./"><span class="brand-mark">F</span> FreeUse<span class="dot">.</span></a>
-    <div class="footer-links"><a href="privacy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div>
-    <small>© <span id="year"></span> FreeUse. All rights reserved.</small>
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand-block"><a class="brand brand-footer" href="./"><span class="brand-symbol">F<span>.</span></span><span class="brand-word">freeuse</span></a><p>Ideas for a changing world.<br>Stay curious, keep exploring.</p></div>
+      <div class="footer-column"><h3>EXPLORE</h3><a href="#latest">Latest stories</a><a href="#latest" data-footer-category="Technology">Technology</a><a href="#latest" data-footer-category="AI">AI & innovation</a><a href="#latest" data-footer-category="Science">Science</a></div>
+      <div class="footer-column"><h3>INFORMATION</h3><a href="#about">About FreeUse</a><a href="privacy.html">Privacy policy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div>
+      <div class="footer-note"><span class="footer-star">✳</span><p>Made for curious minds.</p><span>DISCOVER SOMETHING USEFUL TODAY.</span></div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span id="year"></span> FreeUse. All rights reserved.</span><span>INDEPENDENT DISCOVERY PLATFORM</span></div>
   </footer>
 </body>
 </html>

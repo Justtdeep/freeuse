@@ -1,35 +1,33 @@
-# FreeUse — automatic static website
+# FreeUse — upgraded website
 
-A mobile-friendly static website. It has no database, visitor login, server-side application, or manual content upload after setup.
+A responsive editorial-style static website for technology, AI, science, business and knowledge updates.
 
-## What it does
-- Shows short, attributed previews and links from public RSS feeds.
-- GitHub Actions refreshes `data/posts.json` every six hours (UTC schedule).
-- Visitors do not need accounts.
-- The site can be hosted free on GitHub Pages.
+## Files
+- `index.html` — homepage and story interface
+- `assets/style.css` — responsive dark editorial theme
+- `assets/app.js` — feed loading, category filters, search and mobile navigation
+- `data/posts.json` — generated story data
+- `build_feed.py` — fetches short attributed previews from public RSS feeds
+- `.github/workflows/update-feed.yml` — refreshes the feed every six hours
+
+## Publish with GitHub Pages
+1. Upload all files and folders to the root of your public repository.
+2. Open **Settings → Pages**.
+3. Under Build and deployment, select **Deploy from a branch**.
+4. Select branch `main` and folder `/ (root)`, then Save.
+5. Open the Actions tab and make sure GitHub Actions is allowed to run.
+6. Run **Refresh FreeUse content** manually once from Actions → Refresh FreeUse content → Run workflow.
+
+## Before public launch
+- Replace `YOUR-REAL-EMAIL@example.com` in `contact.html` with a monitored email address.
+- Review privacy and disclaimer wording for the actual services you enable.
+- Check the applicable terms for every RSS source you use.
+- Add original editorial content and useful context. A feed aggregator alone may not provide enough original value for advertising approval.
+- Add official AdSense code only after approval and follow current Google policies.
 
 ## Important limitations
-- “Automatic” means the feed refresh runs on a schedule; feeds can fail, change format, or return no results.
-- This is an RSS discovery/aggregation site, not a source of original journalism. Do not copy full articles or remove publisher attribution. Check each feed provider's terms before commercial use.
-- AdSense approval is not guaranteed. A thin RSS aggregator may be rejected. Add genuinely useful original material, transparent ownership/contact information, a complete privacy policy and any required consent mechanism before applying. Do not click your own ads or encourage visitors to click them.
-- Replace the placeholder contact email and update the policy for your actual operation and applicable laws.
-- Add the official AdSense code only after the site is approved.
-
-## Publish from Android using GitHub
-1. Create/sign in to a GitHub account.
-2. Create a **public** repository named `freeuse` (or another name).
-3. Upload the contents of this folder to the repository root. Keep `.github/workflows/update-feed.yml` in place. If the GitHub mobile upload interface hides dot-folders, use github.com in your browser with Desktop site enabled.
-4. Open repository **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
-5. Open **Actions** and enable workflows if GitHub asks.
-6. Open the “Refresh FreeUse content” workflow and choose **Run workflow** once. Wait for it to finish.
-7. Your site URL will usually be `https://YOUR-USERNAME.github.io/freeuse/`. GitHub shows the exact URL in Settings → Pages.
-
-## AdSense setup
-1. First publish and test the site.
-2. Add real operator/contact details and a complete privacy policy.
-3. Build enough original, useful content and a clear user experience. Do not rely only on automatically collected headlines.
-4. Apply at Google AdSense. Approval is Google's decision.
-5. Only after approval, paste the official AdSense script into the marked location in `index.html`, and add ad-unit code only where appropriate. Follow Google's current policies and consent requirements.
-
-## Change feed topics
-Edit `FEEDS` in `build_feed.py`, using RSS feeds whose terms permit your intended use. Then commit the file. The next scheduled run uses the updated list.
+- No database, account system, newsletter backend, or internal full-article reader is included.
+- RSS previews link to original publishers. The site does not reproduce full third-party articles.
+- The feed updater depends on public RSS availability and may occasionally return fewer stories or fail.
+- Google Fonts are loaded remotely; system fonts are used as fallback.
+- AdSense approval and revenue are not guaranteed.

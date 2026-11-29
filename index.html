@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="FreeUse brings together automatically refreshed updates on technology, science, business and knowledge, with links to original sources.">
+  <meta name="theme-color" content="#101827">
+  <title>FreeUse — Discover what's useful</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+  <!-- AdSense: after approval, paste the official site-wide script supplied by AdSense here. -->
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">F</span> FreeUse<span class="dot">.</span></a>
+    <nav><a href="#latest">Latest</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> AUTOMATICALLY REFRESHED</div>
+      <h1>Discover what's<br><em>useful.</em></h1>
+      <p>Fresh links and updates across technology, science, business and knowledge — collected in one simple place.</p>
+      <a class="hero-link" href="#latest">Explore latest updates <span>↘</span></a>
+    </section>
+
+    <section class="ad-slot" aria-label="Advertisement">
+      <span>ADVERTISEMENT</span>
+      <div>Ad space — available after AdSense approval</div>
+    </section>
+
+    <section id="latest" class="feed-section">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE DAILY DISCOVERY</div><h2>Latest updates</h2></div>
+        <span id="updated" class="updated">Loading updates…</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter updates">
+        <button class="filter active" data-category="All">All</button>
+        <button class="filter" data-category="Technology">Technology</button>
+        <button class="filter" data-category="Science">Science</button>
+        <button class="filter" data-category="Business">Business</button>
+        <button class="filter" data-category="Knowledge">Knowledge</button>
+      </div>
+      <div id="feed" class="feed-grid">
+        <div class="loading-card">Loading the latest updates…</div>
+      </div>
+      <p id="empty" class="empty" hidden>No updates in this category right now. Please check again later.</p>
+      <p class="source-note">Updates are summaries and headlines from external publishers. Select “Read source” to visit the original publisher.</p>
+    </section>
+
+    <section class="ad-slot lower" aria-label="Advertisement">
+      <span>ADVERTISEMENT</span>
+      <div>Ad space — available after AdSense approval</div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="eyebrow">ABOUT FREEUSE</div>
+      <h2>Useful information.<br>One simple destination.</h2>
+      <p>FreeUse automatically checks selected public RSS feeds and displays brief, attributed previews with links to their original sources. We do not claim ownership of third-party reporting.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="./"><span class="brand-mark">F</span> FreeUse<span class="dot">.</span></a>
+    <div class="footer-links"><a href="privacy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a><a href="contact.html">Contact</a></div>
+    <small>© <span id="year"></span> FreeUse. All rights reserved.</small>
+  </footer>
+</body>
+</html>
